@@ -1,0 +1,40 @@
+/* GOBBLE DASH — page chrome for the game canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1a0f1e;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  width: min(1280px, 100vw);
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #2b1a4d;
+  border: 3px solid #f2a541;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+
+.hint {
+  color: #e8d9b8;
+  font-size: 15px;
+  text-align: center;
+  margin: 10px 0 0;
+  line-height: 1.5;
+}
